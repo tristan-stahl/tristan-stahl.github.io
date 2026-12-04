@@ -8,7 +8,7 @@ sections:
   - block: about.biography
     id: about
     content:
-      title: Welcome...
+      title: About
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: admin
 
@@ -25,7 +25,7 @@ sections:
       title: Contact
       subtitle:
       text: |-
-        Feel free to reach out me:
+        Feel free to contact me.
       # Contact (add or remove contact options as necessary)
       email: t.stahl@econ.uni-frankfurt.de
       phone: +49 (69) 798-34801

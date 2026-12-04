@@ -17,11 +17,11 @@ status:
 superuser: true
 
 # Role/position/tagline
-role: PhD Student in Economics
+role: PhD Candidate in Economics
 
 # Organizations/Affiliations to show in About widget
 organizations:
-  - name: GSEFM & Goethe-University Frankfurt
+  - name: GSEFM & Goethe University Frankfurt
     url: https://www.gsefm.eu/about-us.html
 
 # Short bio (displayed in user profile at end of posts)
@@ -30,19 +30,19 @@ bio: ""
 # Interests to show in About widget
 interests:
   - Organizational Economics
-  - Political Economy
+  - Personnel Economics
 
 # Education to show in About widget
 education:
   courses:
-    - course: PhD Economics
+    - course: PhD in Economics
       institution: GSEFM Frankfurt
-      year: ongoing
+      year: expected 2027
     - course: MSc in Quantitative Economics
       institution: GSEFM Frankfurt
       year: 2023
     - course: BSc in Economics and Business Administration
-      institution: Goethe-University Frankfurt
+      institution: Goethe University Frankfurt
       year: 2018
 
 
@@ -81,7 +81,8 @@ social:
 highlight_name: true
 ---
 
-...and thank you for visiting my personal website.
-I am an economics PhD student at GSEFM in Frankfurt and a research assistant in the department of Management and Microeconomics at Goethe University Frankfurt. My work evolves around organizational economics, with a focus on teams and careers in different settings, and political economy.
-On this website you will find my current research and my CV.
-{style="text-align: justify;"}
+I am a PhD candidate in Economics at the Graduate School of Economics, Finance, and Management (GSEFM) and a research assistant in the Department of Management and Microeconomics at Goethe University Frankfurt.
+
+My research focuses on organizational and personnel economics. I study how task assignment, the way teams combine expertise, and performance evaluation shape productivity and careers.
+
+Much of my research builds on collaborations with organizations and the analysis of large administrative and textual datasets. I am also a consultant at the European Bank for Reconstruction and Development (EBRD) and was a visiting PhD student at the Toulouse School of Economics in 2024.

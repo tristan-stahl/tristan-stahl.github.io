@@ -1,46 +1,44 @@
-## Working Paper
+## Working Papers
+
 {{< spoiler text="**Gender Promotion Gaps in Knowledge Work: The Role of Task Assignment in Teams**" >}}
 <div style="text-align: justify;">
-Using rich data on personnel records, work assignments, and performance in a financial institution, we uncover the mechanisms leading to promotion gaps in knowledge teamwork. We find a substantial promotion gap for women in early career stages. Analyzing over a decade of personnel and investment project data reveals that assignments to project team leaderships (a “promotable” task) are crucial in explaining the gaps in promotions and affect long-term careers. We find causal evidence that male supervisors favor male bankers, while women benefit from female supervisors. A survey among employees indicates that women perceive to be disadvantaged in the assignments of tasks, but they do not differ in aspirations and demand for these roles.
+Using personnel records and data on work assignments and performance at a financial institution, we study how gender promotion gaps arise in knowledge work. We find a substantial promotion gap for women early in their careers. More than a decade of personnel and investment project data shows that assignments to project leadership roles are crucial to explaining the gaps and affect long-term careers. We find causal evidence that male supervisors favor male bankers and that women benefit from female supervisors. In an employee survey, women report feeling disadvantaged in task assignments. Women and men report similar aspirations for project leadership roles.
 </div>
 {{< /spoiler >}}
-_Working Paper_
-*(joint with [Çağatay Bircan](https://uk.linkedin.com/in/cagatay-bircan) and [Guido Friebel](https://www.guidofriebel.com))*  
-{{% staticref "/uploads/BFS_GenderPromotionGapsKnowledgeWork.pdf" "newtab" %}}Most recent version{{% /staticref %}}; [EBRD WP](https://www.ebrd.com/publications/working-papers/gender-promotion-gaps-in-knowledge-work-the-role-of-task-assignment-in-teams)
+*With [Çağatay Bircan](https://uk.linkedin.com/in/cagatay-bircan) and [Guido Friebel](https://www.guidofriebel.com)*\
+Revise and resubmit at *Management Science*
 
+{{% staticref "/uploads/BFS_GenderPromotionGapsKnowledgeWork.pdf" "newtab" %}}Latest version (May 2026){{% /staticref %}} <!-- · [EBRD Working Paper](https://www.ebrd.com/home/news-and-events/publications/economics/working-papers/gender-promotion-gaps-in-knowledge-work.html) -->
 
-
-
-## Work in Progress
 {{< spoiler text="**Interdisciplinary Research in Economics**" >}}
 <div style="text-align: justify;">
-Interdisciplinarity is seen as a desirable aspect of research projects that is often promoted by research institutions. However, our study reveals that interdisciplinary research projects are associated with lower citation counts and worse journal placements. These findings suggest that there is a misalignment between the goals of  research institutions and researchers, because researchers need highly ranked publications for their promotions.
-We study a sample of over 13,000 research articles published in economics journals in 2011 and 2012 and present three novel measures of interdisciplinarity. We conduct a Specification Curve (SC) Analysis, which allows for a transparent discussion of data analytic decisions and the visualization of their impact on effect sizes. Furthermore, we find that conducting interdisciplinary research is not a high-risk, high-reward endeavor, but instead: that citation counts to interdisciplinary articles do not keep pace with those of non-interdisciplinary articles over time.  Our results are not due to a false classification of cross-disciplinary articles as having low interdisciplinarity, as shown by a robustness exercise in which we include business articles. The results of this study may be used to better align researcher and institutional goals.
+Solving complex societal problems often requires combining different types of knowledge. We study how interdisciplinarity relates to research impact using more than 13,000 articles published in economics journals in 2011 and 2012 and three new measures of interdisciplinarity. We find a robust negative relationship between interdisciplinarity within economics and research impact. Differences in which authors and institutions pursue interdisciplinary research and where their papers are published appear to explain much of this relationship.
 </div>
 {{< /spoiler >}}
-_Manuscript available on request_  
-*(joint with [Marc Diederichs](https://www.marc-diederichs.de))*
+*With [Marc Diederichs](https://www.marc-diederichs.de)*\
+Manuscript available on request
 
 {{< spoiler text="**On Self-Organization: The Formation of Volunteer Fire Brigades in 19th-Century Baden**" >}}
 <div style="text-align: justify;">
-UHow does self-organization emerge? We study the formation of volunteer fire brigades in 19th-century Baden, then a sovereign state in the German lands. Many communities — though far from all — established these brigades, a form of bottom-up collective action that persists to this day. Self-organization emerged where local shocks met pre-existing civic associations: a major fire sharply raised the likelihood of founding a brigade, but only in communities that already had a singing or gymnastics club. 
+How does self-organization emerge? We study the formation of volunteer fire brigades in 19th-century Baden, then a sovereign state in the German lands. Many communities established these brigades, a form of bottom-up collective action that persists to this day. A major fire sharply raised the likelihood of founding a brigade only in communities that already had a singing or gymnastics club.
 </div>
 {{< /spoiler >}}
-_Manuscript available on request_  
-*(joint with [Guido Friebel](https://www.guidofriebel.com) and Sebastian Koch)*
+*With [Guido Friebel](https://www.guidofriebel.com) and Sebastian Koch*\
+Manuscript available on request
 
+## Work in Progress
 
+{{< spoiler text="**Project Opportunities, Performance, and Promotion**" >}}
+<div style="text-align: justify;">
+How do firms evaluate workers whose performance depends on the projects they lead? Using personnel records and data on more than 10,000 investment projects at a financial institution, I study how project opportunities and performance relate to promotion decisions. I also examine how past project opportunities and performance relate to subsequent project assignments.
+</div>
+{{< /spoiler >}}
+*Single-authored*
 
-## Early Stage
 {{< spoiler text="**Lexical Slant in Economics**" >}}
+<div style="text-align: justify;">
+Using a large corpus of full-text economics articles from JSTOR, we study how common gender stereotypes are in academic research, what explains their prevalence, and how they relate to academic careers. We combine text-based measures of stereotypes with longitudinal data on researchers, their publications, and their institutional affiliations.
+</div>
 {{< /spoiler >}}
-*(joint with [Emmanuelle Auriol](https://www.tse-fr.eu/people/emmanuelle-auriol),
-[Daniel Chen](https://users.nber.org/~dlchen/),
-and [Guido Friebel](https://www.guidofriebel.com))*  
-
-{{< spoiler text="**Transparency in Lobbying**" >}}
-{{< /spoiler >}}
-
-{{< spoiler text="**Learning in Teams**" >}}
-{{< /spoiler >}}
-
+*With [Emmanuelle Auriol](https://www.tse-fr.eu/people/emmanuelle-auriol), [Daniel Chen](https://users.nber.org/~dlchen/), and [Guido Friebel](https://www.guidofriebel.com)*\
+Funded by the German Research Foundation (DFG)
