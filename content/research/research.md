@@ -6,9 +6,8 @@ Using rich data on personnel records, work assignments, and performance in a fin
 </div>
 {{< /spoiler >}}
 *With [Çağatay Bircan](https://uk.linkedin.com/in/cagatay-bircan) and [Guido Friebel](https://www.guidofriebel.com)*\
-Revise and resubmit at *Management Science*
+Revise and resubmit at *Management Science* {{< staticref "/uploads/BFS_GenderPromotionGapsKnowledgeWork.pdf" "newtab" >}}Latest version (May 2026){{< /staticref >}} <!-- · [EBRD Working Paper](https://www.ebrd.com/home/news-and-events/publications/economics/working-papers/gender-promotion-gaps-in-knowledge-work.html) -->
 
-{{% staticref "/uploads/BFS_GenderPromotionGapsKnowledgeWork.pdf" "newtab" %}}Latest version (May 2026){{% /staticref %}} <!-- · [EBRD Working Paper](https://www.ebrd.com/home/news-and-events/publications/economics/working-papers/gender-promotion-gaps-in-knowledge-work.html) -->
 
 {{< spoiler text="**Multi-field and Interdisciplinary Research in Economics**" >}}
 <div style="text-align: justify;">
